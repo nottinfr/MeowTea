@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeowTea</title>
+    <link rel="stylesheet" type="text/css" href="styles/mainStyle.css">
+    <link rel="icon" type="image/x-icon" href="images/meowtea_iconsmall.png">
+</head>
+
+<body>
+    <div class="bar">
+        <header>
+            <h1>
+                <a href="index.html">
+                    <img src="images/meowtea_logo.png" alt="MeowTea" width="75%">
+                </a>
+            </h1>
+            <h2>
+                An experience worth all nine lives!
+            </h2>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="news.html">Announcements</a></li>
+                <li><a href="cats.html">Purrfect Employees</a></li>
+                <li><a href="staff.html">Regular Employees</a></li>
+                <li><a href="hours.html">Locations and Hours</a></li>
+                <li><a href="inquire.html">Inquiries and Orders</a></li>
+            </ul>
+        </nav>
+    </div>
+    <main>
+        <h2>Order Now!</h2>
+        <form id="form" name="form" method="GET" action="#">
+            <label id="nameLabel" for="name2">Full Name</label>
+            <input type="text" id="name2" name="name2" placeholder="John Johnson" size="25">
+            <label id="emailLabel" for="email2">Email</label>
+            <input type="email" id="email2" name="email2" placeholder="john.johnson@example.com" size="25">
+            <label id="partyLabel" for="party">Party Size</label>
+            <input type="text" id="party" name="party" placeholder="Number of people" size="2"><br>
+            <label id="catLabel" for="catSelect">Which cat would you like to accompany you?</label>
+            <select id="catSelect" name="catSelect">
+                <option value="none" selected>None</option>
+                <option value="cat1">cat1</option>
+                <option value="cat2">cat2</option>
+                <option value="cat3">cat3</option>
+            </select>
+            <fieldset id="itemList">
+                <legend>Which items would you like to order?</legend>
+                <input type="checkbox" id="cake1" name="items" value="cake1"><label for="cake1">Strawberry Shortcake</label><br>
+                <input type="checkbox" id="cake2" name="items" value="cake2"><label for="cake2">Chocolate Chip Cat-Cookies</label><br>
+                <input type="checkbox" id="cake3" name="items" value="cake3"><label for="cake3">Triple Chocolate Cake</label><br>
+                <input type="checkbox" id="drink1" name="items" value="drink1"><label for="drink1">Tropical Fruit Tea</label><br>
+                <input type="checkbox" id="drink2" name="items" value="drink2"><label for="drink2">Rose Oolong Milk Tea</label><br>
+                <input type="checkbox" id="drink3" name="items" value="drink3"><label for="drink3">MeowTea Signature Latte</label><br>
+            </fieldset>
+            <label id="commentLabel" for="message2">Comment</label>
+            <textarea id="message2" name="message2" placeholder="Your message here" rows="5" cols="30"
+                maxlength="50"></textarea>
+            <div id="buttons">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Clear">
+            </div>
+        </form>
+
+        <h2>Send Us a Message</h2>
+        <form id="form" name="form" method="GET" action="#">
+            <fieldset id="fieldset">
+                <legend>What kind of message is this?</legend>
+                <input type="radio" id="comment" name="message" value="comment" checked><label
+                    for="comment">Comment</label><br>
+                <input type="radio" id="suggestion" name="message" value="suggestion"><label
+                    for="suggestion">Suggestion</label><br>
+            </fieldset>
+            <label id="nameLabel" for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="John Johnson" size="25">
+            <label id="emailLabel" for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="john.johnson@example.com" size="25">
+            <label id="messageLabel" for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Your message here" rows="5" cols="30"
+                maxlength="50"></textarea>
+            <div id="buttons">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Clear">
+            </div>
+        </form>
+    </main>
+    <footer class="bar">
+        <ul>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="news.html">Announcements</a></li>
+            <li><a href="cats.html">Our Purrfect Employees</a></li>
+            <li><a href="hours.html">Locations, Hours and Orders</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+        <p>Drawn images made by Minh-Tien Vo</p>
+        <p>Dan Reyes, https://pixabay.com/photos/cat-feline-animal-domestic-window-9751060/</p>
+        <p>JS Creative Lab, https://pixabay.com/photos/simba-cat-portrait-cat-photography-8618301/</p>
+        <p>Source: Pexels, https://pixabay.com/photos/kitten-white-cat-cute-domestic-1285341/</p>
+    </footer>
+</body>
